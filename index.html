@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EazTrip — From Planning to Landing, We Make It Smooth</title>
+<meta name="description" content="EazTrip helps you find and book the best flight deals to destinations worldwide, with 24/7 support and flexible cancellation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body>
+
+<header class="site-header home-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">
+        <img src="assets/img/eaztrip-icon.png" alt="EazTrip Travels logo">
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="flights.html">Flights</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="flights.html" class="btn btn-primary">Book Now</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>180+</strong><span>Destinations</span></div>
+          <div class="hero-stat"><strong>60+</strong><span>Airline Partners</span></div>
+          <div class="hero-stat"><strong style="display:flex; align-items:center; justify-content:center; gap:6px;"><svg width="22" height="22" viewBox="0 0 24 24" fill="#e02424" stroke="#e02424" stroke-width="0.5" style="flex-shrink:0;"><path d="M12 2.5l2.9 6.16 6.6.74-4.9 4.66 1.28 6.5L12 17.77 6.12 20.56l1.28-6.5-4.9-4.66 6.6-.74z"/></svg>4.8/5</strong><span>Traveler Rating</span></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="search-widget" id="flight-search-form">
+      <div class="trip-toggle">
+        <button type="button" class="active" data-trip="round">Round Trip</button>
+        <button type="button" data-trip="oneway">One Way</button>
+      </div>
+      <div class="field">
+        <label for="from">From</label>
+        <input type="text" id="from" placeholder="City or airport">
+      </div>
+      <div class="field">
+        <label for="to">To</label>
+        <input type="text" id="to" placeholder="City or airport">
+      </div>
+      <div class="field">
+        <label for="depart">Departure</label>
+        <input type="date" id="depart">
+      </div>
+      <div class="field" id="return-field">
+        <label for="return">Return</label>
+        <input type="date" id="return">
+      </div>
+      <button type="submit" class="btn btn-primary">Search</button>
+      <p class="form-status" id="search-status" style="grid-column: 1 / -1; margin: 0;"></p>
+    </form>
+  </div>
+</section>
+
+<div class="container">
+  <h2 class="pre-destinations-heading">From Planning to Landing – <span>we make it smooth</span></h2>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Popular Right Now</span>
+      <h2>Top Destinations This Season</h2>
+      <p>Hand-picked deals our travelers are booking most.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%2C%20Agra%2C%20India%20edit2.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">India</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,299 <small>round trip</small></p>
+          <p>Palaces, temples, and vibrant culture await.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sigiriya%20Rock%20Fortress.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Sri Lanka</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,350 <small>round trip</small></p>
+          <p>Ancient forts, tea hills, and golden beaches.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Intramuros%20(16672570553).jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Manila, Philippines</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,050 <small>round trip</small></p>
+          <p>Historic Intramuros meets modern city life.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20Cebu%20City.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Cebu, Philippines</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,050 <small>round trip</small></p>
+          <p>Island hopping, waterfalls, and white-sand beaches.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Jeddah%20Corniche%20(1).jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Jeddah, Saudi Arabia</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,800 <small>round trip</small></p>
+          <p>Red Sea views and the historic old town.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Sphinx%20of%20Giza%20and%20Pyramid%20of%20Cheops.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Cairo, Egypt</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,800 <small>round trip</small></p>
+          <p>Pyramids, the Nile, and ancient wonders.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Dhaka%20Lalbagh%20Fort%205.JPG?width=800') center/cover;"></div>
+        <h3 class="dest-name">Dhaka, Bangladesh</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,500 <small>round trip</small></p>
+          <p>Rich heritage and bustling riverside markets.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Boudhanath%20stupa%2C%20Kathmandu%2001.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Nepal</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,399 <small>round trip</small></p>
+          <p>Himalayan peaks and timeless mountain culture.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Petermann%20Ranges%20(AU)%2C%20Uluru-Kata%20Tjuta%20National%20Park%2C%20Uluru%2C%20Kuniya%20Walk%20--%202019%20--%203674.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Australia</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$699 <small>round trip</small></p>
+          <p>Outback icons and laid-back coastal charm.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20the%20Emerald%20Buddha.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">Bangkok, Thailand</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$899 <small>round trip</small></p>
+          <p>Golden temples, street food, and river life.</p>
+        </div>
+      </div>
+      <div class="dest-card">
+        <div class="dest-photo" style="background: url('https://commons.wikimedia.org/wiki/Special:FilePath/Cape%20Town%20(ZA)%2C%20Table%20Mountain%20--%202024%20--%202825.jpg?width=800') center/cover;"></div>
+        <h3 class="dest-name">South Africa</h3>
+        <div class="dest-body">
+          <p class="dest-price">from NZ$1,899 <small>round trip</small></p>
+          <p>Table Mountain views and coastal adventure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why EazTrip</span>
+      <h2>Booking Flights, Made Effortless</h2>
+    </div>
+    <div class="grid grid-4">
+      <div class="feature-card feature-card--photo">
+        <div class="feature-photo" style="background-image: url('https://images.pexels.com/photos/6114347/pexels-photo-6114347.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+        <div class="feature-body">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>Best Price Guarantee</h3>
+          <p>We track fares across airlines so you always get a competitive price.</p>
+        </div>
+      </div>
+      <div class="feature-card feature-card--photo">
+        <div class="feature-photo" style="background-image: url('https://images.pexels.com/photos/7709255/pexels-photo-7709255.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+        <div class="feature-body">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 18 0M3 12v4a2 2 0 0 0 2 2h1v-6H4a1 1 0 0 0-1 1zm18 0v4a2 2 0 0 1-2 2h-1v-6h2a1 1 0 0 1 1 1z"/></svg></div>
+          <h3>24/7 Support</h3>
+          <p>Real people ready to help before, during, and after your trip.</p>
+        </div>
+      </div>
+      <div class="feature-card feature-card--photo">
+        <div class="feature-photo" style="background-image: url('https://images.pexels.com/photos/284923/pexels-photo-284923.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+        <div class="feature-body">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg></div>
+          <h3>Secure Booking</h3>
+          <p>Bank-level encryption keeps your payment and data protected.</p>
+        </div>
+      </div>
+      <div class="feature-card feature-card--photo">
+        <div class="feature-photo" style="background-image: url('https://images.pexels.com/photos/5408684/pexels-photo-5408684.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+        <div class="feature-body">
+          <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <h3>Flexible Cancellation</h3>
+          <p>Plans change — most fares can be adjusted with no hassle.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Simple Process</span>
+      <h2>Book in Three Easy Steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Search</h3>
+        <p>Enter your route and dates to compare flights instantly.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Compare</h3>
+        <p>Filter by price, airline, and schedule to find your fit.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Book</h3>
+        <p>Confirm your seat in minutes with secure checkout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Traveler Stories</span>
+      <h2>Loved by Thousands of Travelers</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p>"EazTrip found me a flight $150 cheaper than anywhere else. Booking took less than five minutes."</p>
+        <div class="testimonial-person">
+          <div class="avatar" style="background-image: url('https://images.pexels.com/photos/29852895/pexels-photo-29852895.jpeg?auto=compress&cs=tinysrgb&w=200');"></div>
+          <div><strong>Amara O.</strong><br><small>Toronto, Canada</small></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p>"My flight got rescheduled and support handled everything within the hour. Genuinely impressed."</p>
+        <div class="testimonial-person">
+          <div class="avatar" style="background-image: url('https://images.pexels.com/photos/9092311/pexels-photo-9092311.jpeg?auto=compress&cs=tinysrgb&w=200');"></div>
+          <div><strong>Rahul K.</strong><br><small>Bengaluru, India</small></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-rating">★★★★★</div>
+        <p>"Clean, fast, no annoying upsells. Exactly what I want when booking a trip."</p>
+        <div class="testimonial-person">
+          <div class="avatar" style="background-image: url('https://images.pexels.com/photos/38197025/pexels-photo-38197025.jpeg?auto=compress&cs=tinysrgb&w=200');"></div>
+          <div><strong>Sofia M.</strong><br><small>Lisbon, Portugal</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Get Fare Drop Alerts</h2>
+        <p>Join 50,000+ travelers getting the best deals straight to their inbox.</p>
+      </div>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+    <p class="form-status text-center" id="newsletter-status"></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-brand">
+      <a href="index.html" class="logo footer-logo-text">EAZTRIP TRAVELS</a>
+      <p style="margin-top:16px;">Helping travelers explore the world with ease, real fares, real support, and journeys made simple from start to finish.</p>
+      <div class="footer-locations">
+        <div><strong style="font-family: var(--font-heading); font-weight:700; color:var(--color-primary);">New Zealand</strong><br><a href="https://www.google.com/maps/search/?api=1&query=Jordan+Road%2C+Mangere%2C+Auckland+2022%2C+New+Zealand" target="_blank" rel="noopener"><small style="color:#cbd5e1;">Jordan Road, Mangere, Auckland 2022</small></a></div>
+        <div><strong style="font-family: var(--font-heading); font-weight:700; color:var(--color-primary);">India</strong><br><a href="https://www.google.com/maps/search/?api=1&query=Mohali%2C+Punjab%2C+India" target="_blank" rel="noopener"><small style="color:#cbd5e1;">Mohali, Punjab, India</small></a></div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="flights.html">Flights</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+        <div class="trust-item footer-col-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg>
+          Secure Checkout
+        </div>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">Cancellation Policy</a></li>
+        </ul>
+        <div class="trust-item footer-col-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 0 1 18 0M3 12v4a2 2 0 0 0 2 2h1v-6H4a1 1 0 0 0-1 1zm18 0v4a2 2 0 0 1-2 2h-1v-6h2a1 1 0 0 1 1 1z"/></svg>
+          24/7 Support
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Careers</a></li>
+          <li><a href="contact.html">Press</a></li>
+        </ul>
+        <div class="trust-item footer-col-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Best Price Guarantee
+        </div>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms &amp; Conditions</a></li>
+          <li><a href="refund-policy.html">Refund &amp; Cancellation Policy</a></li>
+        </ul>
+        <div class="trust-item footer-col-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          Verified Reviews
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> EazTrip. All rights reserved.</span>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.6V3.3C15.9 3.2 15 3 13.9 3c-2.4 0-4 1.4-4 4.1v2.7H7.2V13H10v8h3.5z"/></svg></a>
+        <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3l7.5 9.2L3.4 21h2.3l6-6.9 4.8 6.9H21l-7.8-9.6L20 3h-2.3l-5.6 6.4L7.3 3H3z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      </div>
+      <span>Made for travelers, everywhere.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/airports.js"></script>
+<a href="tel:+64228539333" class="call-float" aria-label="Call us">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
+</a>
+<a href="https://wa.me/64228539333" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.49.753 4.804 2.042 6.735L4 29l7.47-1.978A11.9 11.9 0 0 0 16 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.818a9.77 9.77 0 0 1-4.98-1.363l-.357-.21-4.43 1.173 1.185-4.32-.232-.37A9.76 9.76 0 0 1 6.182 15c0-5.413 4.406-9.818 9.819-9.818 5.412 0 9.818 4.405 9.818 9.818 0 5.412-4.406 9.818-9.818 9.818zm5.378-7.342c-.294-.147-1.74-.858-2.01-.956-.27-.098-.467-.147-.663.147-.196.294-.76.956-.932 1.153-.172.196-.343.221-.637.074-.294-.147-1.242-.458-2.366-1.46-.875-.78-1.466-1.744-1.638-2.038-.172-.294-.018-.453.129-.6.133-.132.294-.343.441-.515.147-.172.196-.294.294-.49.098-.196.049-.368-.025-.515-.074-.147-.663-1.596-.909-2.187-.24-.576-.483-.498-.663-.507l-.565-.01c-.196 0-.515.074-.785.368-.27.294-1.03 1.006-1.03 2.454s1.054 2.847 1.2 3.043c.147.196 2.073 3.166 5.022 4.44.702.303 1.25.484 1.677.62.705.224 1.346.192 1.853.117.565-.084 1.74-.711 1.985-1.398.245-.686.245-1.275.172-1.398-.074-.123-.27-.196-.564-.343z"/></svg>
+</a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
